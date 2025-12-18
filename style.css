@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+input, select {
+  display: block;
+  margin-bottom: 5px;
+  padding: 6px;
+  width: 250px;
+}
+
+input.error-border, select.error-border {
+  border: 2px solid red;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.error-inline {
+  color: red;
+  font-size: 12px;
+  margin-left: 10px;
+}

@@ -1,0 +1,65 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Interactive Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h2>Interactive Form</h2>
+
+  <form id="myForm">
+
+    <!-- Username -->
+    <label>Username</label><br />
+    <input type="text" id="username" />
+    <div class="error" id="username-error"></div>
+
+    <!-- Email -->
+    <label>Email</label><br />
+    <input type="email" id="email" />
+    <div class="error" id="email-error"></div>
+
+    <!-- Password -->
+    <label>Password</label><br />
+    <input type="password" id="password" />
+    <div class="error" id="password-error"></div>
+
+    <!-- Confirm Password -->
+    <label>Confirm Password</label><br />
+    <input type="password" id="confirm-password" />
+    <div class="error" id="confirm-password-error"></div>
+
+    <!-- Interesting Topics -->
+    <p>
+      Interesting Topics
+      <span class="error-inline" id="topic-error"></span>
+    </p>
+    <input type="checkbox" name="topic" value="js" /> JavaScript
+    <input type="checkbox" name="topic" value="css" /> CSS
+    <input type="checkbox" name="topic" value="html" /> HTML
+
+    <br /><br />
+
+    <!-- Gender -->
+    <label>
+      Gender
+      <span class="error-inline" id="gender-error"></span>
+    </label><br />
+    <select id="gender">
+      <option value="">---</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+    </select>
+
+    <br /><br />
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
